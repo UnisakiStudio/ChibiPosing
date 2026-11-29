@@ -20,16 +20,13 @@
           "keywords": [
             "VRChat"
           ],
-          "dependencies": {
-            "jp.unisakistudio.posingsystem": "3.3.0"
-          },
           "vpmDependencies": {
-            "jp.unisakistudio.posingsystem": "3.3.0"
+            "jp.unisakistudio.posingsystem": ">=3.3.0"
           },
           "repo": "https://github.com/UnisakiStudio/ChibiPosing",
-          "url": "https://github.com/UnisakiStudio/ChibiPosing/releases/download/1.0.0-alpha.0/jp.unisakistudio.chibiposing-1.0.0-alpha.0.zip",
+          "url": "https://github.com/UnisakiStudio/ChibiPosing/releases/download/1.0.0-alpha.0/jp.unisakistudio.chibiposing-1.0.0-alpha.0-rev2.zip",
           "documentationUrl": "https://yunisaki.booth.pm/items/9255860",
-          "zipSHA256": "de236a9ec31cf544e15be46d5708852b01c5bc8d700bdf25d07b9eb81881d7f7"
+          "zipSHA256": "da850e0a47e9026cd0dbf0559682a2f85ac17732b4cb5d3221a9636be92aa67f"
         }
       }
     },
