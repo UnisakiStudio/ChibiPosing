@@ -1,0 +1,20 @@
+{
+    "name": "jp.unisakistudio.chibiposingeditor",
+    "rootNamespace": "",
+    "references": [
+        "jp.unisakistudio.chibiposing",
+        "jp.unisakistudio.posingsystemeditor",
+        "jp.unisakistudio.posingsystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

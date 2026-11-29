@@ -1,0 +1,482 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c68cd740f6c4ecda8d1aa85b6d8e921, type: 3}
+  m_Name: ChibiPosingAutoPoseCatalog
+  m_EditorClassIdentifier: 
+  formatVersion: 2
+  productName: Chibi Posing Tool
+  productionReady: 1
+  poses:
+  - poseKey: "\u7ACB\u3061\u59FF\u52E2_\u3048\u3063\u3078\u3093"
+    sourceAnimation: {fileID: 7400000, guid: 469d01378424499b8331564c25bc3a05, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 8
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: -0.9372869, y: -0.5828005, z: -0.09482708}
+      targetRotationOffset: {x: -0.59681207, y: -0.70129466, z: -0.36581802, w: -0.13482717}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.8941908, y: 0.32896113, z: -0.30365676}
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 2
+      solveOrder: 0
+      limb: 1
+      targetSpace: 0
+      targetBone: 8
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: 0.812899, y: -0.62169504, z: 0.13566984}
+      targetRotationOffset: {x: -0.4169496, y: 0.7721988, z: 0.34926325, w: -0.328447}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: 0.8485813, y: 0.16420798, z: -0.5029369}
+  - poseKey: "\u7ACB\u3061\u59FF\u52E2_\u3050\u3063\u3069"
+    sourceAnimation: {fileID: 7400000, guid: 8ea44c1cabe843379f8ea23f22880fdf, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 8
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 2
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: -0.95570004, y: -0.64410377, z: 0.3232203}
+      targetRotationOffset: {x: 0.5063614, y: 0.54794, z: 0.6208543, w: 0.24062385}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.80370563, y: 0.30993405, z: -0.5079352}
+  - poseKey: "\u7ACB\u3061\u59FF\u52E2_\u306E\u305E\u304D\u307F"
+    sourceAnimation: {fileID: 7400000, guid: 2b8e28b96720423b9489f98dc4efde8d, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 21
+      useViewPosition: 0
+      positionSpace: 1
+      lengthReference: 7
+      applyPositionX: 1
+      applyPositionY: 0
+      applyPositionZ: 0
+      normalizedTargetOffset: {x: -0.02057822, y: 0.1149801, z: 0.026624441}
+      targetRotationOffset: {x: -0.024065234, y: 0.83913565, z: -0.06918017, w: 0.53896797}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.8414422, y: 0.13803825, z: 0.5224179}
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 2
+      solveOrder: 0
+      limb: 1
+      targetSpace: 0
+      targetBone: 22
+      useViewPosition: 0
+      positionSpace: 1
+      lengthReference: 7
+      applyPositionX: 1
+      applyPositionY: 0
+      applyPositionZ: 0
+      normalizedTargetOffset: {x: -0.019183561, y: -0.116185784, z: 0.02700296}
+      targetRotationOffset: {x: 0.0143518895, y: -0.7561266, z: -0.18347755, w: 0.6280149}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: 0.06461431, y: -0.63621104, z: -0.76880455}
+  - poseKey: "\u7ACB\u3061\u59FF\u52E2_\u3046\u3067\u304F\u307F"
+    sourceAnimation: {fileID: 7400000, guid: 8d3f3ede084c46e0a42577991e21dc06, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 8
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: 0.32291675, y: 0.13290021, z: 0.58672464}
+      targetRotationOffset: {x: -0.08692451, y: 0.7358933, z: 0.5400039, w: -0.39912534}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.84723645, y: -0.35905278, z: 0.39149913}
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 2
+      solveOrder: 0
+      limb: 1
+      targetSpace: 0
+      targetBone: 8
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: -0.16458116, y: 0.25728717, z: 0.7504926}
+      targetRotationOffset: {x: -0.13179733, y: -0.84677404, z: -0.25613123, w: -0.44721347}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: 0.75516856, y: -0.51670086, z: 0.40341133}
+  - poseKey: "\u7ACB\u3061\u59FF\u52E2_\u305D\u308F\u305D\u308F"
+    sourceAnimation: {fileID: 7400000, guid: f61df936b77f4f2db0ca1f22638cfabf, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 8
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: 0.15787978, y: 0.4741651, z: 0.66295004}
+      targetRotationOffset: {x: -0.34752488, y: 0.6318125, z: 0.66941744, w: -0.17866108}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.73707914, y: -0.6645688, z: 0.12272997}
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 2
+      solveOrder: 0
+      limb: 1
+      targetSpace: 0
+      targetBone: 8
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: -0.31835315, y: 0.44561085, z: 0.77708834}
+      targetRotationOffset: {x: -0.15990244, y: -0.7079358, z: -0.58860004, w: -0.35610127}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: 0.7021845, y: -0.70896155, z: 0.06565353}
+  - poseKey: "\u7ACB\u3061\u59FF\u52E2_\u3044\u304D\u304E\u308C"
+    sourceAnimation: {fileID: 7400000, guid: 92d71b0b816e4742beefd07b6b168b9c, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 3
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 4
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: 0.007443143, y: 0.3410847, z: 0.3089408}
+      targetRotationOffset: {x: 0.4565421, y: 0.36171958, z: 0.43556568, w: 0.68630236}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.72476196, y: 0.2122298, z: -0.65549874}
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 2
+      solveOrder: 0
+      limb: 1
+      targetSpace: 0
+      targetBone: 4
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 4
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: 0.020295337, y: 0.29158658, z: 0.21190101}
+      targetRotationOffset: {x: 0.41883537, y: -0.6089497, z: -0.29849792, w: 0.60386777}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: 0.9936146, y: 0.039438188, z: 0.10570986}
+  - poseKey: "\u7ACB\u3061\u59FF\u52E2_\u3057\u306E\u3073\u3088\u308A"
+    sourceAnimation: {fileID: 7400000, guid: c0c12b16017f4ec094d2ce47c9ef5275, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 10
+      useViewPosition: 1
+      positionSpace: 1
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: -0.08290825, y: -0.6611906, z: 0.11566909}
+      targetRotationOffset: {x: -0.58763725, y: 0.8032787, z: 0.09013504, w: 0.03607577}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.58058846, y: -0.8020725, z: -0.1399879}
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 2
+      solveOrder: 0
+      limb: 1
+      targetSpace: 0
+      targetBone: 4
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 3
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: -0.6317727, y: 0.18897974, z: -0.29692668}
+      targetRotationOffset: {x: -0.49429393, y: 0.8676925, z: 0.05013649, w: -0.01642161}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: 0.90846086, y: -0.3867348, z: 0.1585403}
+  - poseKey: "\u4E2D\u8170\u59FF\u52E2_\u308F\u3044\u308B\u3069"
+    sourceAnimation: {fileID: 7400000, guid: bcaf64c19a7c49adbe78b36634bfc995, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 10
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 3
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: -0.08763422, y: -0.946385, z: 1.1448785}
+      targetRotationOffset: {x: 0.06106648, y: 0.9327744, z: 0.21487759, w: 0.2828963}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.9827153, y: -0.15929922, z: 0.094309814}
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 2
+      solveOrder: 0
+      limb: 1
+      targetSpace: 0
+      targetBone: 10
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 3
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: 0.43377557, y: -0.8125765, z: 1.1333132}
+      targetRotationOffset: {x: 0.105831645, y: -0.89453006, z: -0.15259284, w: 0.4066093}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: 0.97912705, y: -0.19516057, z: -0.056766726}
+  - poseKey: "\u4E2D\u8170\u59FF\u52E2_\u307B\u304A\u3065\u3048"
+    sourceAnimation: {fileID: 7400000, guid: 7f2a23bf14a3470889541f92d17437ab, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 10
+      useViewPosition: 1
+      positionSpace: 0
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: -0.28793514, y: -0.46242216, z: -0.0038179683}
+      targetRotationOffset: {x: -0.9600947, y: 0.20713775, z: -0.010548793, w: -0.18761939}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.051855076, y: -0.9974342, z: -0.04935647}
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 2
+      solveOrder: 0
+      limb: 1
+      targetSpace: 0
+      targetBone: 10
+      useViewPosition: 1
+      positionSpace: 0
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: 0.2821129, y: -0.46703413, z: 0.025999522}
+      targetRotationOffset: {x: -0.93854153, y: -0.21214333, z: -0.065832905, w: -0.26419887}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: 0.00413143, y: -0.99374086, z: -0.11163381}
+  - poseKey: "\u4E2D\u8170\u59FF\u52E2_\u3088\u3086\u3046"
+    sourceAnimation: {fileID: 7400000, guid: 85106a9e7e904c4aaeaa175700202d94, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 10
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 3
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: -0.6402477, y: -0.05284978, z: -1.0327221}
+      targetRotationOffset: {x: -0.31281573, y: 0.5080937, z: -0.80181587, w: 0.032839157}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.97810274, y: -0.14958248, z: 0.14470713}
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 2
+      solveOrder: 0
+      limb: 1
+      targetSpace: 0
+      targetBone: 10
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 3
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: 0.57430506, y: 0.038093552, z: -0.98537976}
+      targetRotationOffset: {x: -0.19300608, y: -0.4752702, z: 0.848123, w: -0.13249297}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: 0.9764139, y: -0.117316045, z: 0.18125352}
+  - poseKey: "\u4E2D\u8170\u59FF\u52E2_\u3072\u3056\u304B\u304B\u3048"
+    sourceAnimation: {fileID: 7400000, guid: 5d9a241c17a543a8babf351504c60ffc, type: 2}
+    solveIterations: 2
+    limbRules:
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 1
+      solveOrder: 0
+      limb: 0
+      targetSpace: 0
+      targetBone: 18
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: 0.23831868, y: -0.18368405, z: 0.014525916}
+      targetRotationOffset: {x: 0.0869788, y: -0.009361625, z: -0.18782082, w: 0.97829974}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: -0.8541908, y: -0.4944807, z: 0.16076945}
+    - coordinateSpaceVersion: 1
+      enabled: 1
+      label: IK 2
+      solveOrder: 0
+      limb: 1
+      targetSpace: 0
+      targetBone: 4
+      useViewPosition: 0
+      positionSpace: 0
+      lengthReference: 1
+      applyPositionX: 1
+      applyPositionY: 1
+      applyPositionZ: 1
+      normalizedTargetOffset: {x: 0.16330521, y: -0.061827574, z: 0.36549377}
+      targetRotationOffset: {x: -0.17568898, y: -0.8060107, z: -0.5570263, w: 0.09592515}
+      matchEndRotation: 1
+      positionWeight: 1
+      rotationWeight: 1
+      bendDirectionMode: 0
+      poleDirectionInAvatarSpace: {x: 0.8030966, y: -0.53431803, z: -0.2637045}

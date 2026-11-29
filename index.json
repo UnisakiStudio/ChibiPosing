@@ -1,0 +1,69 @@
+{
+  "name": "ちびっこポーズツール",
+  "id": "jp.unisakistudio.chibiposing",
+  "url": "https://raw.githubusercontent.com/UnisakiStudio/ChibiPosing/main/index.json",
+  "packages": {
+    "jp.unisakistudio.chibiposing": {
+      "versions": {
+        "1.0.0-alpha.0": {
+          "name": "jp.unisakistudio.chibiposing",
+          "version": "1.0.0-alpha.0",
+          "displayName": "ちびっこポーズツール",
+          "description": "ちびキャラのVRChatアバター向けに、ゆにさきスタジオのポージングシステムで使えるポーズを収録するパッケージです。",
+          "author": {
+            "name": "UnisakiStudio",
+            "email": "unisaki.studio@gmail.com",
+            "url": "https://yunisaki.booth.pm/"
+          },
+          "unity": "2022.3",
+          "unityRelease": "22f1",
+          "keywords": [
+            "VRChat"
+          ],
+          "dependencies": {
+            "jp.unisakistudio.posingsystem": "3.3.0"
+          },
+          "vpmDependencies": {
+            "jp.unisakistudio.posingsystem": "3.3.0"
+          },
+          "repo": "https://github.com/UnisakiStudio/ChibiPosing",
+          "url": "https://github.com/UnisakiStudio/ChibiPosing/releases/download/1.0.0-alpha.0/jp.unisakistudio.chibiposing-1.0.0-alpha.0.zip",
+          "documentationUrl": "https://yunisaki.booth.pm/items/9255860",
+          "zipSHA256": "de236a9ec31cf544e15be46d5708852b01c5bc8d700bdf25d07b9eb81881d7f7"
+        }
+      }
+    },
+    "jp.unisakistudio.posingsystem": {
+      "versions": {
+        "3.3.0": {
+          "name": "jp.unisakistudio.posingsystem",
+          "version": "3.3.0",
+          "displayName": "ゆにさきポーズシステム",
+          "description": "ゆにさきポーズシステムは可愛いポーズツールを始めとしたゆにさきスタジオで販売しているポーズツールのベースになるシステムです。",
+          "author": {
+            "name": "UnisakiStudio",
+            "email": "unisaki.studio@gmail.com",
+            "url": "https://yunisaki.booth.pm/"
+          },
+          "unity": "2022.3",
+          "documentationUrl": "https://yunisaki.booth.pm/items/5479202",
+          "keywords": [
+            "VRChat"
+          ],
+          "url": "https://github.com/UnisakiStudio/PosingSystem/releases/download/3.3.0/jp.unisakistudio.posingsystem-3.3.0.zip",
+          "repo": "https://github.com/UnisakiStudio/PosingSystem",
+          "dependencies": {
+            "nadena.dev.modular-avatar": "1.16.2",
+            "nadena.dev.ndmf": "1.14.8"
+          },
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.10.4",
+            "nadena.dev.modular-avatar": "^1.16.2",
+            "nadena.dev.ndmf": "^1.14.8"
+          },
+          "zipSHA256": "ea2c941c58e41081026f1ea4d248f5781afc6de3f402af6945e59f0676e8c5f1"
+        }
+      }
+    }
+  }
+}
