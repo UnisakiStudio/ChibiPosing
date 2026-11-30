@@ -27,6 +27,29 @@
           "url": "https://github.com/UnisakiStudio/ChibiPosing/releases/download/1.0.0-alpha.0/jp.unisakistudio.chibiposing-1.0.0-alpha.0-rev2.zip",
           "documentationUrl": "https://yunisaki.booth.pm/items/9255860",
           "zipSHA256": "da850e0a47e9026cd0dbf0559682a2f85ac17732b4cb5d3221a9636be92aa67f"
+        },
+        "1.0.0-alpha.1": {
+          "name": "jp.unisakistudio.chibiposing",
+          "version": "1.0.0-alpha.1",
+          "displayName": "ちびっこポーズツール",
+          "description": "ちびキャラのVRChatアバター向けに、ゆにさきスタジオのポージングシステムで使えるポーズを収録するパッケージです。",
+          "author": {
+            "name": "UnisakiStudio",
+            "email": "unisaki.studio@gmail.com",
+            "url": "https://yunisaki.booth.pm/"
+          },
+          "unity": "2022.3",
+          "unityRelease": "22f1",
+          "keywords": [
+            "VRChat"
+          ],
+          "vpmDependencies": {
+            "jp.unisakistudio.posingsystem": ">=3.3.0"
+          },
+          "repo": "https://github.com/UnisakiStudio/ChibiPosing",
+          "url": "https://github.com/UnisakiStudio/ChibiPosing/releases/download/1.0.0-alpha.1/jp.unisakistudio.chibiposing-1.0.0-alpha.1.zip",
+          "documentationUrl": "https://yunisaki.booth.pm/items/9255860",
+          "zipSHA256": "7a0f93c51e2a29c165b551e541896a8131513f4e27ae4bc2800fda6967d8be4d"
         }
       }
     },

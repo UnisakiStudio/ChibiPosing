@@ -81,7 +81,11 @@
     "だいのじ",
     "ぶりっじ",
     "おっきなべっど",
-    "うわーん"
+    "うわーん",
+    "ひざたて",
+    "ゆめのなか",
+    "ふてくされ",
+    "まるまり"
   ],
   "languages": [
     {
@@ -422,6 +426,22 @@
         {
           "key": "うわーん",
           "value": "Waaah!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Knees Up"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "Dreamland"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Sulking"
+        },
+        {
+          "key": "まるまり",
+          "value": "Curled Up"
         }
       ]
     },
@@ -763,6 +783,22 @@
         {
           "key": "うわーん",
           "value": "Ouin !"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Genoux relevés"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "Au pays des rêves"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Bouderie"
+        },
+        {
+          "key": "まるまり",
+          "value": "En boule"
         }
       ]
     },
@@ -1104,6 +1140,22 @@
         {
           "key": "うわーん",
           "value": "Uèèè!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Ginocchia alzate"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "Nel mondo dei sogni"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Con il broncio"
+        },
+        {
+          "key": "まるまり",
+          "value": "Rannicchiati"
         }
       ]
     },
@@ -1445,6 +1497,22 @@
         {
           "key": "うわーん",
           "value": "哇啊啊！"
+        },
+        {
+          "key": "ひざたて",
+          "value": "仰卧屈膝"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "梦乡"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "闹别扭"
+        },
+        {
+          "key": "まるまり",
+          "value": "蜷成一团"
         }
       ]
     },
@@ -1786,6 +1854,22 @@
         {
           "key": "うわーん",
           "value": "哇啊啊！"
+        },
+        {
+          "key": "ひざたて",
+          "value": "仰躺屈膝"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "夢鄉"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "鬧彆扭"
+        },
+        {
+          "key": "まるまり",
+          "value": "蜷成一團"
         }
       ]
     },
@@ -2127,6 +2211,22 @@
         {
           "key": "うわーん",
           "value": "으아앙!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "무릎 세우기"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "꿈나라"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "토라졌어"
+        },
+        {
+          "key": "まるまり",
+          "value": "몸 웅크리기"
         }
       ]
     },
@@ -2468,6 +2568,22 @@
         {
           "key": "うわーん",
           "value": "กรีดร้องดังๆ"
+        },
+        {
+          "key": "ひざたて",
+          "value": "นอนชันเข่า"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "ในห้วงฝัน"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "งอนแล้ว"
+        },
+        {
+          "key": "まるまり",
+          "value": "นอนขดตัว"
         }
       ]
     },
@@ -2809,6 +2925,22 @@
         {
           "key": "うわーん",
           "value": "Wäääh!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Knie aufgestellt"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "Im Traumland"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Schmollen"
+        },
+        {
+          "key": "まるまり",
+          "value": "Eingerollt"
         }
       ]
     },
@@ -3150,6 +3282,22 @@
         {
           "key": "うわーん",
           "value": "¡Buaaa!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Rodillas levantadas"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "En sueños"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "De morros"
+        },
+        {
+          "key": "まるまり",
+          "value": "Hecho un ovillo"
         }
       ]
     },
@@ -3491,6 +3639,22 @@
         {
           "key": "うわーん",
           "value": "Buááá!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Joelhos levantados"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "No mundo dos sonhos"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "De amuo"
+        },
+        {
+          "key": "まるまり",
+          "value": "Enroscado"
         }
       ]
     },
@@ -3832,6 +3996,22 @@
         {
           "key": "うわーん",
           "value": "Buááá!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Joelhos levantados"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "No mundo dos sonhos"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "De bico"
+        },
+        {
+          "key": "まるまり",
+          "value": "Encolhidinho"
         }
       ]
     },
@@ -4173,6 +4353,22 @@
         {
           "key": "うわーん",
           "value": "громкий крик"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Колени вверх"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "В стране снов"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Надулся"
+        },
+        {
+          "key": "まるまり",
+          "value": "Калачиком"
         }
       ]
     },
@@ -4514,6 +4710,22 @@
         {
           "key": "うわーん",
           "value": "кричати голосно"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Коліна вгору"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "У країні снів"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Надувся"
+        },
+        {
+          "key": "まるまり",
+          "value": "Калачиком"
         }
       ]
     },
@@ -4855,6 +5067,22 @@
         {
           "key": "うわーん",
           "value": "krzycząc głośno"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Kolana w górze"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "W krainie snów"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Foch"
+        },
+        {
+          "key": "まるまり",
+          "value": "W kłębek"
         }
       ]
     },
@@ -5196,6 +5424,22 @@
         {
           "key": "うわーん",
           "value": "hardop schreeuwen"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Knieën omhoog"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "Dromenland"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Pruilen"
+        },
+        {
+          "key": "まるまり",
+          "value": "Opgerold"
         }
       ]
     },
@@ -5537,6 +5781,22 @@
         {
           "key": "うわーん",
           "value": "skriker högt"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Knäna upp"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "I drömlandet"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Surar"
+        },
+        {
+          "key": "まるまり",
+          "value": "Ihopkurad"
         }
       ]
     },
@@ -5878,6 +6138,22 @@
         {
           "key": "うわーん",
           "value": "råber højt"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Knæene op"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "I drømmeland"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Surmuler"
+        },
+        {
+          "key": "まるまり",
+          "value": "Rullet sammen"
         }
       ]
     },
@@ -6219,6 +6495,22 @@
         {
           "key": "うわーん",
           "value": "huutaa äänekkäästi"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Polvet pystyssä"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "Unimaassa"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Mökötystä"
+        },
+        {
+          "key": "まるまり",
+          "value": "Kerällä"
         }
       ]
     },
@@ -6560,6 +6852,22 @@
         {
           "key": "うわーん",
           "value": "skriker høyt"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Knærne opp"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "I drømmeland"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Furter"
+        },
+        {
+          "key": "まるまり",
+          "value": "Sammenkrøpet"
         }
       ]
     },
@@ -6901,6 +7209,22 @@
         {
           "key": "うわーん",
           "value": "křičí hlasitě"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Kolena vzhůru"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "V říši snů"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Trucování"
+        },
+        {
+          "key": "まるまり",
+          "value": "V klubíčku"
         }
       ]
     },
@@ -7242,6 +7566,22 @@
         {
           "key": "うわーん",
           "value": "yüksek sesle bağırıyor"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Dizler yukarıda"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "Rüyalar âleminde"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Küskün"
+        },
+        {
+          "key": "まるまり",
+          "value": "Kıvrılmış"
         }
       ]
     },
@@ -7583,6 +7923,22 @@
         {
           "key": "うわーん",
           "value": "berteriak keras"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Lutut terangkat"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "Di alam mimpi"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Merajuk"
+        },
+        {
+          "key": "まるまり",
+          "value": "Meringkuk"
         }
       ]
     },
@@ -7924,6 +8280,22 @@
         {
           "key": "うわーん",
           "value": "khóc lớn tiếng"
+        },
+        {
+          "key": "ひざたて",
+          "value": "Nằm co gối"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "Trong giấc mơ"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "Hờn dỗi"
+        },
+        {
+          "key": "まるまり",
+          "value": "Cuộn tròn"
         }
       ]
     },
@@ -8265,6 +8637,22 @@
         {
           "key": "うわーん",
           "value": "ऊँआँ!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "घुटने उठाकर"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "सपनों में"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "रूठे हुए"
+        },
+        {
+          "key": "まるまり",
+          "value": "सिमटकर"
         }
       ]
     },
@@ -8606,6 +8994,22 @@
         {
           "key": "うわーん",
           "value": "ভ্যাঁ!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "হাঁটু তুলে"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "স্বপ্নের দেশে"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "অভিমান"
+        },
+        {
+          "key": "まるまり",
+          "value": "গুটিসুটি"
         }
       ]
     },
@@ -8947,6 +9351,22 @@
         {
           "key": "うわーん",
           "value": "ஓவென்று அழுகை!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "முழங்கால்களை உயர்த்தி"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "கனவுலகில்"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "செல்லக் கோபம்"
+        },
+        {
+          "key": "まるまり",
+          "value": "சுருண்டு படுத்தல்"
         }
       ]
     },
@@ -9288,6 +9708,22 @@
         {
           "key": "うわーん",
           "value": "భోరున ఏడుపు!"
+        },
+        {
+          "key": "ひざたて",
+          "value": "మోకాళ్లు పైకి"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "కలల లోకంలో"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "అలక"
+        },
+        {
+          "key": "まるまり",
+          "value": "ముడుచుకుని"
         }
       ]
     },
@@ -9629,6 +10065,22 @@
         {
           "key": "うわーん",
           "value": "الصراخ بصوت عال"
+        },
+        {
+          "key": "ひざたて",
+          "value": "الركبتان مرفوعتان"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "في عالم الأحلام"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "زعلان"
+        },
+        {
+          "key": "まるまり",
+          "value": "متكوّر"
         }
       ]
     },
@@ -9970,6 +10422,22 @@
         {
           "key": "うわーん",
           "value": "בוכה בקול רם"
+        },
+        {
+          "key": "ひざたて",
+          "value": "ברכיים מורמות"
+        },
+        {
+          "key": "ゆめのなか",
+          "value": "בארץ החלומות"
+        },
+        {
+          "key": "ふてくされ",
+          "value": "מצב רוח זועף"
+        },
+        {
+          "key": "まるまり",
+          "value": "מכורבל"
         }
       ]
     }
