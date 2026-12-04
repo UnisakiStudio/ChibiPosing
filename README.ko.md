@@ -1,6 +1,6 @@
 # 치비 포즈 툴
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/ko/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/ko/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 작은 아바타에 어울리는 장난기 넘치고 활기찬 어린이 포즈를 추가해 보세요!
 머리 높이와 방향에 따라 자동으로 바뀌는 다섯 가지 자세를 설정하고 친구들과 대화하거나 사진을 찍을 때 활용해 보세요.

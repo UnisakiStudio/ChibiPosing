@@ -1,6 +1,6 @@
 # Strumento pose chibi
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/it/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/it/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 Dai al tuo piccolo avatar pose giocose ed energiche create per i piccoli personaggi!
 Scegli le pose per cinque categorie che cambiano automaticamente con l'altezza e l'angolazione della testa, sia che tu stia chiacchierando con gli amici o scattando foto.

@@ -1,6 +1,6 @@
 # Інструмент для чібі-поз
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/uk/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/uk/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 Надати вашому маленькому аватару грайливі, енергійні пози, створені для малих персонажів!
 Виберіть пози для п’ яти категорій, які автоматично змінюватимуться відповідно до висоти і кута вашого обличчя під час розмови з друзями або фотографування.

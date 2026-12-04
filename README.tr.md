@@ -1,6 +1,6 @@
 # Chibi Poz Aracı
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/tr/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/tr/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 Küçük avatarınıza küçük karakterler için yapılmış eğlenceli, enerjik pozlar verin!
 Arkadaşlarınızla konuşuyor veya fotoğraf çekiyorsunuz olsun, kafanızın yüksekliği ve açısı ile otomatik olarak değişen beş kategori için pozlar seçin.

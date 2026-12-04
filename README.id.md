@@ -1,6 +1,6 @@
 # Alat Pose Chibi
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/id/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/id/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 Berikan avatar kecil Anda bermain-main, pose energi yang dibuat untuk karakter kecil!
 Pilih pose untuk lima kategori yang bertukar secara otomatis dengan tinggi dan sudut kepala Anda, apakah Anda berbicara dengan teman atau mengambil foto.

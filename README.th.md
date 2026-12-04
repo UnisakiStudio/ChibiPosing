@@ -1,6 +1,6 @@
 # เครื่องมือโพสท่าจิบิ
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/th/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/th/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 ให้อวตารตัวเล็กของคุณ ท่าทางที่สนุกสนานและมีพลัง ทำขึ้นมาสำหรับตัวละครตัวน้อย
 เลือกโทนสำหรับ5ประเภทที่เปลี่ยนอัตโนมัติกับความสูงและมุมของหัวของคุณ ไม่ว่าคุณจะพูดคุยกับเพื่อนหรือถ่ายรูป

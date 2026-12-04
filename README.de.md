@@ -1,6 +1,6 @@
 # Chibi-Posentool
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/de/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/de/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 Geben Sie Ihrem kleinen Avatar verspielte, energiegeladene Posen für kleine Charaktere!
 Wählen Sie Posen für fünf Kategorien, die automatisch mit der Höhe und dem Winkel Ihres Kopfes wechseln, egal ob Sie mit Freunden chatten oder Fotos machen.

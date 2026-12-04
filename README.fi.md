@@ -1,6 +1,6 @@
 # Chibi-asentotyökalu
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/fi/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/fi/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 Anna pieni avatar leikkisä, energinen poses tehty pienille hahmoille!
 Valitse viiden luokan asentoja, jotka vaihtuvat automaattisesti pään korkeuden ja kulman mukaan riippumatta siitä, jutteletko ystäviesi kanssa vai otatko kuvia.

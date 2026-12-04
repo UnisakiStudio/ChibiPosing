@@ -1,6 +1,6 @@
 # Narzędzie do póz chibi
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/pl/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/pl/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 Daj swojemu małemu awatarowi zabawne, energetyczne pozycje stworzone dla małych postaci!
 Wybieraj pozycje z pięciu kategorii, które automatycznie zmieniają się wraz z wysokością i kątem głowy, niezależnie od tego, czy rozmawiasz ze znajomymi, czy robisz zdjęcia.

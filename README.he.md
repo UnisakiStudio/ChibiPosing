@@ -1,6 +1,6 @@
 # כלי התנוחות לצ'יבי
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/he/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/he/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 תני לאוטאר הקטן שלך תנוחות משחקיות ואנרגטיות שנוצרו עבור דמות קטנה!
 בחר תנוחות לחמש קטגוריות שמשתנות אוטומטית עם הגובה והזווית של הראש שלך, בין אם אתה מדבר עם חברים או צולם.

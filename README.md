@@ -1,6 +1,6 @@
 # ちびっこポーズツール
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/ja/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/ja/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 可愛い低身長アバターにぴったりのやんちゃで元気なちびっこ用姿勢をアバターに組み込めるツールです！
 立ち・中腰・座り・うつ伏せ・仰向けの5種類から好きなポーズを選んで、普段のおしゃべりや写真撮影を楽しみましょう！

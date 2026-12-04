@@ -1,6 +1,6 @@
 # చిబి పోజ్ సాధనం
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/te/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/te/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 మీ చిన్న అవతారానికి ఆటపట్టించే, శక్తివంతమైన పోజులు ఇవ్వండి!
 స్వయంచాలకంగా మీ తల యొక్క ఎత్తు మరియు కోణంతో మార్చే ఐదు వర్గాల కోసం పోజులను ఎంచుకోండి, మీరు స్నేహితులతో చాట్ చేస్తున్నారా లేదా ఫొటోలను తీసుకుంటున్నారా.

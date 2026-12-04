@@ -1,6 +1,6 @@
 # சிபி போஸ் கருவி
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/ta/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/ta/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 குட்டி அவதார்களுக்கு ஏற்ற துடிப்பான, குறும்புத்தனமான போஸ்களைச் சேர்க்கலாம்!
 உங்கள் தலையின் உயரம் மற்றும் கோணத்துடன் தானாகவே மாறும் ஐந்து பிரிவுகளுக்கான தோற்றங்களை தேர்ந்தெடுக்கவும், நீங்கள் நண்பர்களுடன் உரையாடுகிறீர்களா அல்லது புகைப்படம் எடுக்குகிறீர்களா.

@@ -1,6 +1,6 @@
 # চিবি পোজ টুল
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/bn/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/bn/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 আপনার ছোট্ট অ্যাভাটারকে খেলার মতো, শক্তিশালী পোজ দিন যা ছোট চরিত্রের জন্য তৈরি করা হয়েছে!
 পাঁচটি শ্রেণীর পোজ বেছে নিন যা স্বয়ংক্রিয়ভাবে আপনার মাথার উচ্চতা এবং কোণ অনুযায়ী পরিবর্তিত হয়, আপনি বন্ধুদের সাথে কথা বলছেন অথবা ছবি তুলছেন।

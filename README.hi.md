@@ -1,6 +1,6 @@
 # चिबी पोज़ टूल
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/hi/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/hi/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 छोटे कद वाले अवतारों को बच्चों की चंचल और जोशीली मुद्राएँ दें!
 पांच श्रेणियों के लिए पोज़ चुनें जो अपने सिर की ऊंचाई और कोण के साथ स्वचालित रूप से स्विच करते हैं, चाहे आप दोस्तों के साथ बात कर रहे हों या तस्वीरें ले रहे हों।

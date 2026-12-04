@@ -1,6 +1,6 @@
 # Công cụ tạo dáng chibi
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/vi/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/vi/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 Cho nhân vật nhỏ của bạn những tư thế vui vẻ, năng động làm cho các nhân vật nhỏ!
 Chọn tư thế cho năm loại tự động chuyển đổi với độ cao và góc của đầu bạn, dù bạn đang nói chuyện với bạn bè hay chụp ảnh.

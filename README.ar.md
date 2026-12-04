@@ -1,6 +1,6 @@
 # أداة وضعيات تشيبي
 
-[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/ar/CHANGELOG.md) · [VN3 (JA)](Packages\jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
+[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG](Packages/jp.unisakistudio.chibiposing/Documentation~/Localization/ar/CHANGELOG.md) · [VN3 (JA)](Packages/jp.unisakistudio.chibiposing/Legal/ChibiPosing_Terms_ja.pdf)
 
 أعطي صورةك الصغيرة لعبة، وضعيات نشطة مصنوعة لشخصيات صغيرة!
 اختار مواقف لخمس فئات تتحول تلقائيا مع ارتفاع وزاوية رأسك، سواء كنت تتحدث مع الأصدقاء أو أخذ الصور.

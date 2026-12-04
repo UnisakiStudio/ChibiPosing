@@ -19,7 +19,7 @@ nav = " · ".join(f"[{lang}]({filename(lang)})" for lang in texts)
 for lang, text in texts.items():
     title, content = text.strip().split("\n", 1)
     content = re.sub(r"^■\s*(.+?)\s*■$", r"## \1", content.strip(), flags=re.M)
-    terms = f"{package}/Legal/ChibiPosing_Terms_ja.pdf"
+    terms = f"{package.as_posix()}/Legal/ChibiPosing_Terms_ja.pdf"
     log = localization / lang / "CHANGELOG.md"
     assert (root / log).is_file() and (root / terms).is_file()
     output = f"# {title}\n\n[BOOTH](https://yunisaki.booth.pm/items/9255860) · [VPM](https://UnisakiStudio.github.io/ChibiPosing/) · [CHANGELOG]({log.as_posix()}) · [VN3 (JA)]({terms})\n\n{content}\n\n{nav}\n"
