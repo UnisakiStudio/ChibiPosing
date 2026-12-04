@@ -1,9 +1,5 @@
-## 1.0.0-alpha.1
-
-- Nye positurer: Knærne opp, I drømmeland, Furter, Sammenkrøpet (81 → 85).
-- Snu seg: sover fredelig, tar en lur, Knærne opp.
-
-## 1.0.0-alpha.0 (Utviklingsversjon)
+## [1.0.0]
 
 - Første utgave.
-- Inneholder 81 positurer som er justert med Mamehinata som referanseavatar.
+- Inneholder 85 positurer som er justert med Mamehinata som referanseavatar.
+- Snu seg: sover fredelig, tar en lur, Knærne opp.

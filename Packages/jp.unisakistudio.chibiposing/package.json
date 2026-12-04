@@ -1,6 +1,6 @@
 {
   "name": "jp.unisakistudio.chibiposing",
-  "version": "1.0.0-alpha.1",
+  "version": "1.0.0",
   "displayName": "ちびっこポーズツール",
   "description": "ちびキャラのVRChatアバター向けに、ゆにさきスタジオのポージングシステムで使えるポーズを収録するパッケージです。",
   "author": {
@@ -17,6 +17,6 @@
     "jp.unisakistudio.posingsystem": ">=3.3.0"
   },
   "repo": "https://github.com/UnisakiStudio/ChibiPosing",
-  "url": "https://github.com/UnisakiStudio/ChibiPosing/releases/download/1.0.0-alpha.1/jp.unisakistudio.chibiposing-1.0.0-alpha.1.zip",
+  "url": "https://github.com/UnisakiStudio/ChibiPosing/releases/download/1.0.0/jp.unisakistudio.chibiposing-1.0.0.zip",
   "documentationUrl": "https://yunisaki.booth.pm/items/9255860"
 }

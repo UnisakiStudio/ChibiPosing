@@ -1,9 +1,5 @@
-## 1.0.0-alpha.1
-
-- Uudet asennot: Polvet pystyssä, Unimaassa, Mökötystä, Kerällä (81 → 85).
-- Kyljen kääntäminen: nukkuu rauhallisesti, ottaa päiväunia, Polvet pystyssä.
-
-## 1.0.0-alpha.0 (Kehitysversio)
+## [1.0.0]
 
 - Ensimmäinen julkaisu.
-- Mukana on 81 asentoa, jotka on säädetty Mamehinata-avatarin mukaan.
+- Mukana on 85 asentoa, jotka on säädetty Mamehinata-avatarin mukaan.
+- Kyljen kääntäminen: nukkuu rauhallisesti, ottaa päiväunia, Polvet pystyssä.

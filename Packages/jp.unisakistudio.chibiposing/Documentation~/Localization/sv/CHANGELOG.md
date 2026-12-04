@@ -1,9 +1,5 @@
-## 1.0.0-alpha.1
-
-- Nya poser: Knäna upp, I drömlandet, Surar, Ihopkurad (81 → 85).
-- Vända sig: sover fredligt, ta en tupplur, Knäna upp.
-
-## 1.0.0-alpha.0 (Utvecklingsversion)
+## [1.0.0]
 
 - Första utgåvan.
-- Innehåller 81 poser som har justerats med Mamehinata som referensavatar.
+- Innehåller 85 poser som har justerats med Mamehinata som referensavatar.
+- Vända sig: sover fredligt, ta en tupplur, Knäna upp.

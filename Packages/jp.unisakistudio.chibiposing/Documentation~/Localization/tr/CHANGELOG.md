@@ -1,9 +1,5 @@
-## 1.0.0-alpha.1
-
-- Yeni pozlar: Dizler yukarıda, Rüyalar âleminde, Küskün, Kıvrılmış (81 → 85).
-- Yana dönme: Barış içinde uyuyor, uykuya dalmak, Dizler yukarıda.
-
-## 1.0.0-alpha.0 (Geliştirme sürümü)
+## [1.0.0]
 
 - İlk sürüm.
-- Mamehinata avatarı referans alınarak ayarlanmış 81 poz içerir.
+- Mamehinata avatarı referans alınarak ayarlanmış 85 poz içerir.
+- Yana dönme: Barış içinde uyuyor, uykuya dalmak, Dizler yukarıda.
