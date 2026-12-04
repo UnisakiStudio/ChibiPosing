@@ -1,7 +1,7 @@
 {
   "name": "ちびっこポーズツール",
   "id": "jp.unisakistudio.chibiposing",
-  "url": "https://raw.githubusercontent.com/UnisakiStudio/ChibiPosing/main/index.json",
+  "url": "https://UnisakiStudio.github.io/ChibiPosing/index.json",
   "packages": {
     "jp.unisakistudio.chibiposing": {
       "versions": {
@@ -133,8 +133,47 @@
             "nadena.dev.ndmf": "^1.14.8"
           },
           "zipSHA256": "60101eda935b4d73707fefdc644e06e75798fcf3ce35982d7fd3dec371d2478b"
+        },
+        "3.3.1": {
+          "name": "jp.unisakistudio.posingsystem",
+          "version": "3.3.1",
+          "displayName": "ゆにさきポーズシステム",
+          "description": "ゆにさきポーズシステムは可愛いポーズツールを始めとしたゆにさきスタジオで販売しているポーズツールのベースになるシステムです。",
+          "author": {
+            "name": "UnisakiStudio",
+            "email": "unisaki.studio@gmail.com",
+            "url": "https://yunisaki.booth.pm/"
+          },
+          "unity": "2022.3",
+          "documentationUrl": "https://yunisaki.booth.pm/items/5479202",
+          "keywords": [
+            "VRChat"
+          ],
+          "url": "https://github.com/UnisakiStudio/PosingSystem/releases/download/3.3.1/jp.unisakistudio.posingsystem-3.3.1.zip",
+          "repo": "https://github.com/UnisakiStudio/PosingSystem",
+          "dependencies": {
+            "nadena.dev.modular-avatar": "1.16.2",
+            "nadena.dev.ndmf": "1.14.8"
+          },
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.10.4",
+            "nadena.dev.modular-avatar": "^1.16.2",
+            "nadena.dev.ndmf": "^1.14.8"
+          },
+          "zipSHA256": "91b62dd299fff2c3688b619edc31752c4b7d0c3605f861c415e58021a7f97760"
         }
       }
     }
-  }
+  },
+  "author": {
+    "email": "unisaki.studio@gmail.com",
+    "name": "UnisakiStudio",
+    "url": "https://yunisaki.booth.pm/"
+  },
+  "description": "ちびっこポーズツールとゆにさきポーズシステムのVPM配布リポジトリです。",
+  "infoLink": {
+    "url": "https://github.com/UnisakiStudio/ChibiPosing",
+    "text": "View on GitHub"
+  },
+  "bannerUrl": "icon.png"
 }

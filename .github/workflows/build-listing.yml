@@ -1,0 +1,47 @@
+name: Build Repo Listing
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['source.json', 'Website/**', 'Tools/Listing/**', '.github/workflows/build-listing.yml']
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_run:
+    workflows: ['Build Release']
+    types: [completed]
+concurrency:
+  group: chibi-listing
+  cancel-in-progress: false
+jobs:
+  listing:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python Tools/Listing/build.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Keep legacy VPM subscriptions current
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- index.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh VPM listings"
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: Website
+      - uses: actions/deploy-pages@v4
+        id: deployment

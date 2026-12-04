@@ -1,0 +1,20 @@
+{
+  "name": "ちびっこポーズツール",
+  "id": "jp.unisakistudio.chibiposing",
+  "url": "https://UnisakiStudio.github.io/ChibiPosing/index.json",
+  "author": {
+    "email": "unisaki.studio@gmail.com",
+    "name": "UnisakiStudio",
+    "url": "https://yunisaki.booth.pm/"
+  },
+  "description": "ちびっこポーズツールとゆにさきポーズシステムのVPM配布リポジトリです。",
+  "infoLink": {
+    "url": "https://github.com/UnisakiStudio/ChibiPosing",
+    "text": "View on GitHub"
+  },
+  "bannerUrl": "icon.png",
+  "githubRepos": [
+    "UnisakiStudio/ChibiPosing",
+    "UnisakiStudio/PosingSystem"
+  ]
+}

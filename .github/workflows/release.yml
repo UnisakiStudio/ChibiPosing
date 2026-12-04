@@ -1,0 +1,25 @@
+name: Build Release
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify documentation
+        run: python Tools/Documentation/readmes.py --check
+      - name: Package product and create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          pkg=jp.unisakistudio.chibiposing
+          cd "Packages/$pkg"
+          version=$(jq -er '.version' package.json)
+          file="$pkg-$version.zip"
+          test "$(jq -r '.url' package.json)" = "https://github.com/$GITHUB_REPOSITORY/releases/download/$version/$file"
+          git archive --format=zip --output="$RUNNER_TEMP/$file" "HEAD:Packages/$pkg"
+          gh release create "$version" "$RUNNER_TEMP/$file" package.json --target "$GITHUB_SHA" --title "ちびっこポーズツール $version" --notes-file CHANGELOG.md

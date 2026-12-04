@@ -1,0 +1,14 @@
+name: Multilingual documentation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['README*.md', 'Packages/**', 'Tools/Documentation/**', '.github/workflows/documentation.yml']
+  pull_request:
+jobs:
+  documentation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python Tools/Documentation/readmes.py --check
+      - run: python Tools/Localization/check.py
