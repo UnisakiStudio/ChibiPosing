@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3132099606121929171, guid: ecde0b1d67f9e854992715d64f778d8c, type: 3}
+      propertyPath: Control.icon
+      value:
+      objectReference: {fileID: 2800000, guid: 29193f547c854d5db935694cbc6d3867, type: 3}
     - target: {fileID: 3111512797015574386, guid: ecde0b1d67f9e854992715d64f778d8c, type: 3}
       propertyPath: settingName
       value: "\u3061\u3073\u3063\u3053\u30DD\u30FC\u30BA\u30C4\u30FC\u30EB\u8A2D\u5B9A"
