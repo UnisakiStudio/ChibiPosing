@@ -105,6 +105,34 @@
             "nadena.dev.ndmf": "^1.14.8"
           },
           "zipSHA256": "ea2c941c58e41081026f1ea4d248f5781afc6de3f402af6945e59f0676e8c5f1"
+        },
+        "3.3.2": {
+          "name": "jp.unisakistudio.posingsystem",
+          "version": "3.3.2",
+          "displayName": "ゆにさきポーズシステム",
+          "description": "ゆにさきポーズシステムは可愛いポーズツールを始めとしたゆにさきスタジオで販売しているポーズツールのベースになるシステムです。",
+          "author": {
+            "name": "UnisakiStudio",
+            "email": "unisaki.studio@gmail.com",
+            "url": "https://yunisaki.booth.pm/"
+          },
+          "unity": "2022.3",
+          "documentationUrl": "https://yunisaki.booth.pm/items/5479202",
+          "keywords": [
+            "VRChat"
+          ],
+          "url": "https://github.com/UnisakiStudio/PosingSystem/releases/download/3.3.2/jp.unisakistudio.posingsystem-3.3.2.zip",
+          "repo": "https://github.com/UnisakiStudio/PosingSystem",
+          "dependencies": {
+            "nadena.dev.modular-avatar": "1.16.2",
+            "nadena.dev.ndmf": "1.14.8"
+          },
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.10.4",
+            "nadena.dev.modular-avatar": "^1.16.2",
+            "nadena.dev.ndmf": "^1.14.8"
+          },
+          "zipSHA256": "60101eda935b4d73707fefdc644e06e75798fcf3ce35982d7fd3dec371d2478b"
         }
       }
     }
